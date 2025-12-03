@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "titulo": "Cien años de soledad",
+        "autor": "Gabriel García Márquez"
+    },
+    {
+        "id": 2,
+        "titulo": "1984",
+        "autor": "George Orwell"
+    },
+    {
+        "id": 3,
+        "titulo": "El principito",
+        "autor": "Antoine de Saint-Exupéry"
+    },
+    {
+        "id": 4,
+        "titulo": "Orgullo y prejuicio",
+        "autor": "Jane Austen"
+    },
+    {
+        "id": 5,
+        "titulo": "Don Quijote de la Mancha",
+        "autor": "Miguel de Cervantes"
+    },
+    {
+        "id": 6,
+        "titulo": "Fahrenheit 451",
+        "autor": "Ray Bradbury"
+    },
+    {
+        "id": 7,
+        "titulo": "Crónica de una muerte anunciada",
+        "autor": "Gabriel García Márquez"
+    },
+    {
+        "id": 8,
+        "titulo": "El amor en los tiempos del cólera",
+        "autor": "Gabriel García Márquez"
+    },
+    {
+        "id": 9,
+        "titulo": "La sombra del viento",
+        "autor": "Carlos Ruiz Zafón"
+    },
+    {
+        "id": 10,
+        "titulo": "El nombre de la rosa",
+        "autor": "Umberto Eco"
+    },
+    {
+        "id": 11,
+        "titulo": "Harry Potter y la piedra filosofal",
+        "autor": "J.K. Rowling"
+    },
+    {
+        "id": 12,
+        "titulo": "Harry Potter y la cámara secreta",
+        "autor": "J.K. Rowling"
+    },
+    {
+        "id": 13,
+        "titulo": "Harry Potter y el prisionero de Azkaban",
+        "autor": "J.K. Rowling"
+    },
+    {
+        "id": 14,
+        "titulo": "El Hobbit",
+        "autor": "J.R.R. Tolkien"
+    },
+    {
+        "id": 15,
+        "titulo": "El Señor de los Anillos",
+        "autor": "J.R.R. Tolkien"
+    },
+    {
+        "id": 16,
+        "titulo": "Juego de tronos",
+        "autor": "George R.R. Martin"
+    },
+    {
+        "id": 17,
+        "titulo": "Choque de reyes",
+        "autor": "George R.R. Martin"
+    },
+    {
+        "id": 18,
+        "titulo": "Tormenta de espadas",
+        "autor": "George R.R. Martin"
+    },
+    {
+        "id": 19,
+        "titulo": "Los juegos del hambre",
+        "autor": "Suzanne Collins"
+    },
+    {
+        "id": 20,
+        "titulo": "En llamas",
+        "autor": "Suzanne Collins"
+    },
+    {
+        "id": 21,
+        "titulo": "Sinsajo",
+        "autor": "Suzanne Collins"
+    },
+    {
+        "id": 22,
+        "titulo": "La chica del tren",
+        "autor": "Paula Hawkins"
+    },
+    {
+        "id": 23,
+        "titulo": "El código Da Vinci",
+        "autor": "Dan Brown"
+    },
+    {
+        "id": 24,
+        "titulo": "Ángeles y demonios",
+        "autor": "Dan Brown"
+    },
+    {
+        "id": 25,
+        "titulo": "Inferno",
+        "autor": "Dan Brown"
+    },
+    {
+        "id": 26,
+        "titulo": "El alquimista",
+        "autor": "Paulo Coelho"
+    },
+    {
+        "id": 27,
+        "titulo": "Brida",
+        "autor": "Paulo Coelho"
+    },
+    {
+        "id": 28,
+        "titulo": "Veronika decide morir",
+        "autor": "Paulo Coelho"
+    },
+    {
+        "id": 29,
+        "titulo": "Drácula",
+        "autor": "Bram Stoker"
+    },
+    {
+        "id": 30,
+        "titulo": "Frankenstein",
+        "autor": "Mary Shelley"
+    },
+    {
+        "id": 31,
+        "titulo": "Sherlock Holmes: Estudio en escarlata",
+        "autor": "Arthur Conan Doyle"
+    },
+    {
+        "id": 32,
+        "titulo": "El sabueso de los Baskerville",
+        "autor": "Arthur Conan Doyle"
+    },
+    {
+        "id": 33,
+        "titulo": "Matar a un ruiseñor",
+        "autor": "Harper Lee"
+    },
+    {
+        "id": 34,
+        "titulo": "El guardián entre el centeno",
+        "autor": "J.D. Salinger"
+    },
+    {
+        "id": 35,
+        "titulo": "Rebelión en la granja",
+        "autor": "George Orwell"
+    },
+    {
+        "id": 36,
+        "titulo": "La metamorfosis",
+        "autor": "Franz Kafka"
+    },
+    {
+        "id": 37,
+        "titulo": "El jugador",
+        "autor": "Fiódor Dostoyevski"
+    },
+    {
+        "id": 38,
+        "titulo": "Crimen y castigo",
+        "autor": "Fiódor Dostoyevski"
+    },
+    {
+        "id": 39,
+        "titulo": "Los miserables",
+        "autor": "Victor Hugo"
+    },
+    {
+        "id": 40,
+        "titulo": "La divina comedia",
+        "autor": "Dante Alighieri"
+    },
+    {
+        "id": 41,
+        "titulo": "El conde de Montecristo",
+        "autor": "Alexandre Dumas"
+    },
+    {
+        "id": 42,
+        "titulo": "La isla del tesoro",
+        "autor": "Robert Louis Stevenson"
+    },
+    {
+        "id": 43,
+        "titulo": "Viaje al centro de la Tierra",
+        "autor": "Jules Verne"
+    },
+    {
+        "id": 44,
+        "titulo": "Veinte mil leguas de viaje submarino",
+        "autor": "Jules Verne"
+    },
+    {
+        "id": 45,
+        "titulo": "La vuelta al mundo en 80 días",
+        "autor": "Jules Verne"
+    },
+    {
+        "id": 46,
+        "titulo": "El viejo y el mar",
+        "autor": "Ernest Hemingway"
+    },
+    {
+        "id": 47,
+        "titulo": "Por quién doblan las campanas",
+        "autor": "Ernest Hemingway"
+    },
+    {
+        "id": 48,
+        "titulo": "Rayuela",
+        "autor": "Julio Cortázar"
+    },
+    {
+        "id": 49,
+        "titulo": "Pedro Páramo",
+        "autor": "Juan Rulfo"
+    },
+    {
+        "id": 50,
+        "titulo": "El coronel no tiene quien le escriba",
+        "autor": "Gabriel García Márquez"
+    }
+]

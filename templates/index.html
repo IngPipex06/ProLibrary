@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final Ciencias de la Computación I</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Gestor de Bases de Datos No Relacional</h1>
+        <p>Proyecto Final - Ciencias de la Computación I</p>
+    </header>
+
+    <main>
+        <section id="options">
+            <h2>Opciones</h2>
+
+            <div class="options-buttons">
+                <button onclick="agregarLibro_Dialogo.showModal()">Agregar Libro</button>
+                <button onclick="buscarLibro_Dialogo.showModal()">Actualizar Libro</button>
+                <button onclick="consultar_Dialogo.showModal()">Consultar Libro</button>
+                <button onclick="eliminarLibro_Dialogo.showModal()">Eliminar Libro</button>
+            </div>
+
+            <!-- Diálogos (mantengo ids y contenido original) -->
+            <dialog id="agregarLibro_Dialogo">
+                <h2>Agregar Libro</h2>
+                <form id="add-form">
+                    <!-- Eliminamos el input de id: el servidor lo asignará -->
+                    <input type="text" id="titulo" placeholder="Título" required>
+                    <input type="text" id="autor" placeholder="Autor" required>
+                    <button type="submit">Agregar</button>
+                </form>
+                <button onclick="agregarLibro_Dialogo.close()">Cerrar</button>
+            </dialog>
+
+            <dialog id="buscarLibro_Dialogo">
+                <h2>Actualizar Libro</h2>
+                <section id="update-section">
+                    <label for="update-id">ID del libro</label>
+                    <input type="number" id="update-id" placeholder="ID del libro">
+                    <button type="button" onclick="loadForUpdate()">Cargar</button>
+
+                    <label for="update-titulo">Título</label>
+                    <input type="text" id="update-titulo" placeholder="Nuevo título">
+
+                    <label for="update-autor">Autor</label>
+                    <input type="text" id="update-autor" placeholder="Nuevo autor">
+
+                    <div id="update-status" style="margin-top:8px;color:crimson;"></div>
+
+                    <div style="margin-top:10px;">
+                        <button type="button" onclick="updateBook()">Actualizar</button>
+                        <button type="button" onclick="buscarLibro_Dialogo.close()">Cerrar</button>
+                    </div>
+                </section>
+            </dialog>
+
+            <dialog id="consultar_Dialogo">
+                <section id="query">
+                    <h2>Consultar / Buscar</h2>
+                    <select id="query-key">
+                        <option value="id">Id</option>
+                        <option value="autor">Autor</option>
+                        <option value="titulo">Título</option>
+                    </select>
+                    <input type="text" id="query-value" placeholder="Valor">
+                    <button title="Consultar libro " onclick="queryBooks()">Buscar</button>
+                    <div id="query-results"></div>
+                </section>
+                <button onclick="consultar_Dialogo.close()">Cerrar</button>
+            </dialog>
+
+            <dialog id="eliminarLibro_Dialogo">
+                <h2>Eliminar Libro</h2>
+                <section id="delete-section">
+                    <label for="delete-id">ID del libro a eliminar</label>
+                    <input type="number" id="delete-id" placeholder="ID del libro" required>
+
+                    <div id="delete-status" style="margin-top:8px;color:crimson;"></div>
+
+                    <div style="margin-top:10px;">
+                        <button type="button" onclick="deleteBook()">Eliminar</button>
+                        <button type="button" onclick="eliminarLibro_Dialogo.close()">Cerrar</button>
+                    </div>
+                </section>
+            </dialog>
+        </section>
+
+        
+        
+        
+
+        <section id="all-books">
+            <h2>
+                Todos los Libros
+                <button class="refresh-btn" aria-label="Recargar lista" title="Recargar" onclick="loadBooks()">
+                    <!-- icono de recarga simple -->
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M21 12a9 9 0 10-3.1 6.6L21 21v-9h-9l2.1 2.1A7 7 0 1121 12z" fill="currentColor"/>
+                    </svg>
+                </button>
+            </h2>
+            <div id="books-list"></div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

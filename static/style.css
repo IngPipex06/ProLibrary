@@ -1,0 +1,157 @@
+:root{
+    --bg: #efe6dd; /* warm paper */
+    --panel: #f7efe6; /* card/panel */
+    --text-dark: #3b2f2f; /* dark coffee */
+    --muted: #7a675f;
+    --primary: #6b3e2b; /* coffee brown */
+    --primary-hover: #563224;
+    --accent: #c89f80;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--bg);
+    color: var(--text-dark);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+h1 {
+    color: var(--text-dark);
+    margin: 0 0 6px 0;
+}
+
+h2 {
+    color: var(--text-dark);
+    border-bottom: 2px solid rgba(59,47,47,0.08);
+    padding-bottom: 6px;
+}
+
+/* Small circular refresh button placed next to section titles */
+.refresh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    background: transparent;
+    border: 1px solid rgba(59,47,47,0.12);
+    border-radius: 50%;
+    color: var(--text-dark);
+    cursor: pointer;
+    padding: 0;
+}
+.refresh-btn svg { display: block; }
+.refresh-btn:hover { background: rgba(59,47,47,0.04); border-color: rgba(59,47,47,0.18); }
+
+/* Layout for the grouped options area */
+.options-buttons {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 12px;
+}
+
+/* Layout: sidebar on the left and content on the right */
+main {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Make option buttons stacked and full-width in the sidebar */
+.options-buttons > button {
+    width: 100%;
+    text-align: left;
+    padding-left: 12px;
+    background: transparent;
+    color: var(--text-dark);
+    border: 2px solid var(--primary); /* thicker coffee border */
+}
+.options-buttons > button:hover {
+    background: var(--primary);
+    color: #fff; /* text becomes white on hover */
+}
+
+/* Books list: show as a 3-column grid */
+#books-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+/* Adjust individual book card to fit grid nicely */
+.book {
+    padding: 12px;
+    border: 1px solid rgba(59,47,47,0.06);
+    border-radius: 6px;
+    background: var(--panel);
+}
+
+/* Responsive: stack sidebar on small screens and use single column for books */
+/* Responsive steps for the book grid */
+@media (max-width: 1400px) {
+    #books-list { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 1200px) {
+    #books-list { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 900px) {
+    #books-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 700px) {
+    main { grid-template-columns: 1fr; }
+    #books-list { grid-template-columns: 1fr; }
+    .options-buttons { flex-direction: row; flex-wrap: wrap; }
+    .options-buttons > button { width: auto; }
+}
+
+section {
+    background: transparent;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid rgba(59,47,47,0.08);
+    border-radius: 4px;
+    flex: 1;
+    background: #fffdfa;
+}
+
+button {
+    padding: 8px 16px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-hover);
+}
+
+#books-list, #search-result, #query-results {
+    margin-top: 10px;
+}
+
+.book p { margin: 0; color: var(--muted); }
+
+.book h3 { margin: 0 0 6px 0; color: var(--text-dark); font-size: 1rem; }
