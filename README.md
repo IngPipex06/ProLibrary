@@ -43,6 +43,12 @@ El programa viene con 50 libros famosos ya incluidos para probar.
 - Flask para la web
 - HTML/CSS/JavaScript para la interfaz
 
-### Autor
+### Autores
+Este proyecto fue realizado por:
 
-Estudiante de Ciencias de la Computación I
+| Nombre                           | Código        |
+|----------------------------------|---------------|
+| Juliana Camila Rincón Rojas      | 20231020013   |
+| David Santiago Aldana González   | 20222020158   |
+| David Santiago Lugo Piñeros      | 20222020180   |
+| Felipe Cárdenas Mora             | 20231020145   |
