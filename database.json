@@ -2,7 +2,14 @@
     {
         "id": 1,
         "titulo": "Cien años de soledad",
-        "autor": "Gabriel García Márquez"
+        "autor": "Gabriel García Márquez",
+        "readers": [
+            {
+                "user_id": 2,
+                "fecha": "2025-12-03",
+                "calificacion": 3
+            }
+        ]
     },
     {
         "id": 2,

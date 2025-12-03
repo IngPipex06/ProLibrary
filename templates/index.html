@@ -8,8 +8,13 @@
 </head>
 <body>
     <header>
-        <h1>Gestor de Bases de Datos No Relacional</h1>
-        <p>Proyecto Final - Ciencias de la Computación I</p>
+        <div class="header-left">
+            <h1>Gestor de Bases de Datos No Relacional</h1>
+            <p>Proyecto Final - Ciencias de la Computación I</p>
+        </div>
+        <div class="header-actions">
+            <button class="register-btn" onclick="registerDialog.showModal()">Registrar Usuario</button>
+        </div>
     </header>
 
     <main>
@@ -33,6 +38,17 @@
                     <button type="submit">Agregar</button>
                 </form>
                 <button onclick="agregarLibro_Dialogo.close()">Cerrar</button>
+            </dialog>
+
+            <!-- Dialog para registrar usuario -->
+            <dialog id="registerDialog">
+                <h2>Registrar Usuario</h2>
+                <form id="register-form">
+                    <input type="text" id="user-nombre" placeholder="Nombre" required>
+                    <input type="email" id="user-email" placeholder="Email" required>
+                    <button type="submit">Registrar</button>
+                </form>
+                <button onclick="registerDialog.close()">Cerrar</button>
             </dialog>
 
             <dialog id="buscarLibro_Dialogo">
@@ -75,8 +91,15 @@
             <dialog id="eliminarLibro_Dialogo">
                 <h2>Eliminar Libro</h2>
                 <section id="delete-section">
-                    <label for="delete-id">ID del libro a eliminar</label>
-                    <input type="number" id="delete-id" placeholder="ID del libro" required>
+                    <label for="delete-key">Eliminar por</label>
+                    <select id="delete-key">
+                        <option value="id">ID</option>
+                        <option value="titulo">Título</option>
+                        <option value="autor">Autor</option>
+                    </select>
+
+                    <label for="delete-value">Valor</label>
+                    <input type="text" id="delete-value" placeholder="Valor a eliminar" required>
 
                     <div id="delete-status" style="margin-top:8px;color:crimson;"></div>
 

@@ -91,6 +91,86 @@ class DatabaseManager:
     def get_all(self):
         return self.tree.get_all()
 
+
+# Manager para usuarios, idéntico en comportamiento pero usando otro archivo
+class UserManager:
+    def __init__(self, filename="users.json"):
+        self.filename = filename
+        self.tree = AVLTree()
+        self.load_data()
+
+    def load_data(self):
+        if os.path.exists(self.filename):
+            with open(self.filename, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                for obj in data:
+                    self.tree.insert(obj['id'], obj)
+
+    def next_id(self) -> int:
+        all_objs = self.tree.get_all()
+        if not all_objs:
+            return 1
+        try:
+            max_id = max(int(obj['id']) for obj in all_objs)
+        except Exception:
+            max_id = 0
+        return max_id + 1
+
+    def save_data(self):
+        data = self.tree.get_all()
+        with open(self.filename, 'w', encoding='utf-8') as f:
+            json.dump(data, f, indent=4, ensure_ascii=False)
+
+    def insert(self, obj):
+        if 'id' in obj:
+            if self.tree.search(obj['id']):
+                raise ValueError("El id ya existe.")
+            assigned_id = int(obj['id'])
+            obj['id'] = assigned_id
+        else:
+            assigned_id = self.next_id()
+            obj['id'] = assigned_id
+
+        # Ensure default fields
+        if 'books_read' not in obj:
+            obj['books_read'] = []
+
+        self.tree.insert(assigned_id, obj)
+        self.save_data()
+        return obj
+
+    def search_by_id(self, id):
+        return self.tree.search(id)
+
+    def update(self, id, new_obj):
+        if 'id' not in new_obj or new_obj['id'] != id:
+            raise ValueError("El id del nuevo objeto debe coincidir.")
+        existing = self.tree.search(id)
+        if not existing:
+            raise ValueError(f"No existe un usuario con id {id}.")
+        self.tree.insert(id, new_obj)
+        self.save_data()
+
+    def delete(self, id):
+        existing = self.tree.search(id)
+        if not existing:
+            raise ValueError(f"No existe un usuario con id {id}.")
+        self.tree.delete(id)
+        self.save_data()
+
+    def query_by_criteria(self, key, value):
+        results = []
+        if os.path.exists(self.filename):
+            with open(self.filename, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                for obj in data:
+                    if key in obj and obj[key] == value:
+                        results.append(obj)
+        return results
+
+    def get_all(self):
+        return self.tree.get_all()
+
 # Funcion principal que maneja el menu
 def main():
     db = DatabaseManager()  # Crea el gestor

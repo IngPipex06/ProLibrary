@@ -18,8 +18,26 @@ body {
 }
 
 header {
-    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     margin-bottom: 24px;
+}
+
+.header-left p { margin: 0; color: var(--muted); }
+
+.header-actions .register-btn {
+    background: var(--primary);
+    color: #fff;
+    border: 2px solid var(--text-dark);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.header-actions .register-btn:hover {
+    background: transparent;
+    color: var(--text-dark);
+    border: 2px solid var(--primary);
 }
 
 h1 {
